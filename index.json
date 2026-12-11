@@ -14,8 +14,32 @@
       "versions": {
         "1.7.0": {
           "url": "https://girlboss01345.github.io/valenced-plugins/local.hide-messages@1.7.0.zip",
-          "sha256": "178449812776f0efce50c19fd95f2bd48fd36c2371b3f886ebe529eb6f613bba",
+          "sha256": "dfb511620a7f628a8b0fed4d3a080bc62ba314e1d44083502de6c5b8cf3b838d",
           "size": 2901,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "local.stealth": {
+      "name": "Stealth",
+      "description": "Hides the modded-client settings until you tap the Instagram icon on the What's New page.",
+      "author": "You",
+      "icon": "EyeSlashIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://girlboss01345.github.io/valenced-plugins/local.stealth@1.0.0.zip",
+          "sha256": "1617f06e8c33002bce203e414042f86706ee33a70b89224ebeb9e08e4e8cde65",
+          "size": 2207,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
