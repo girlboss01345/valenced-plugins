@@ -5,17 +5,17 @@
   "plugins": {
     "local.hide-messages": {
       "name": "Hide Messages",
-      "description": "Hide individual messages, or every message in a DM, on your device only.",
+      "description": "Hide individual messages, or the whole history of a DM, on your device only.",
       "author": "You",
       "icon": "EyeSlashIcon",
       "channels": {
-        "latest": "1.1.0"
+        "latest": "1.2.0"
       },
       "versions": {
-        "1.1.0": {
-          "url": "https://girlboss01345.github.io/valenced-plugins/local.hide-messages@1.1.0.zip",
-          "sha256": "0610ebff7216d6a4fe65fca6499f3e2b0fb2c413696d0d08fd914e6136cd2b9c",
-          "size": 2060,
+        "1.2.0": {
+          "url": "https://girlboss01345.github.io/valenced-plugins/local.hide-messages@1.2.0.zip",
+          "sha256": "65ef0bbe5b96beb75eef4c21d80c6a88113514117abeca648bae2cc421aefe92",
+          "size": 2265,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
