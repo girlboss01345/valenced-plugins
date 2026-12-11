@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "girlboss01345 plugins",
+  "description": "Personal Valenced plugins.",
+  "plugins": {
+    "local.hide-messages": {
+      "name": "Hide Messages",
+      "description": "Hide individual messages on your device only. Stays hidden after restarts.",
+      "author": "You",
+      "icon": "EyeSlashIcon",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://girlboss01345.github.io/valenced-plugins/local.hide-messages@1.0.0.zip",
+          "sha256": "d2d4223b80302eaf32a4ca5e639116037770b21b02c064b70876b902fc53b6dd",
+          "size": 1761,
+          "dependencies": {
+            "valenced.api": {
+              "version": ">=1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
+}
