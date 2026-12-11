@@ -9,13 +9,13 @@
       "author": "You",
       "icon": "EyeSlashIcon",
       "channels": {
-        "latest": "1.5.0"
+        "latest": "1.6.0"
       },
       "versions": {
-        "1.5.0": {
-          "url": "https://girlboss01345.github.io/valenced-plugins/local.hide-messages@1.5.0.zip",
-          "sha256": "4f31200e5094959e2474ccb3b12b70fa753a86b1471e13b01926466b973b2542",
-          "size": 2874,
+        "1.6.0": {
+          "url": "https://girlboss01345.github.io/valenced-plugins/local.hide-messages@1.6.0.zip",
+          "sha256": "571b2a4959a3fe397e08c49578bd3639f5eaf1fe465a6aae53ab8c35e010331e",
+          "size": 3147,
           "dependencies": {
             "valenced.api": {
               "version": ">=1 <2"
